@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coordinateregionstir.github.io/ksp-mod-manager-fix/sitemap.xml
